@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tráng Xíu Hông? – Bánh tráng ăn vặt đậm vị, giao tận nơi, ship đêm và deal nhóm đến 25%.">
+<title>Tráng Xíu Hông? | Trộn đi có chi mà ngại</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#FA798D;--pink2:#FDB0BE;--deep:#F97A8D;--soft:#FCD9E0;--cream:#FDF3F4;--brown:#6f3540;--white:#fff;--shadow:0 18px 50px rgba(250,121,141,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',sans-serif;color:#542c35;background:var(--cream);line-height:1.7}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(253,243,244,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(250,121,141,.18)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--pink);font-size:20px}
+.brand img{width:54px;height:54px;object-fit:cover;border-radius:50%;box-shadow:0 5px 18px rgba(250,121,141,.22)}
+.navlinks{display:flex;gap:30px;align-items:center;font-weight:600;font-size:14px}
+.navlinks a{transition:.25s}.navlinks a:hover{color:var(--pink)}
+.nav-cta{background:var(--pink);color:white!important;padding:11px 18px;border-radius:999px;box-shadow:0 8px 18px rgba(250,121,141,.25)}
+.menu-btn{display:none;border:0;background:var(--soft);color:var(--pink);font-size:25px;border-radius:12px;width:44px;height:44px}
+section{padding:100px 0;scroll-margin-top:78px}
+.hero{min-height:760px;padding-top:145px;background:radial-gradient(circle at 75% 35%,#fff 0,#FDF3F4 35%,#FCD9E0 100%);overflow:hidden;position:relative}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero:before{width:420px;height:420px;background:rgba(253,176,190,.25);right:-140px;top:100px}
+.hero:after{width:250px;height:250px;background:rgba(250,121,141,.12);left:-120px;bottom:20px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--soft);color:var(--pink);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;margin-bottom:20px}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.15;color:#713640}
+h1{font-size:clamp(48px,7vw,82px);margin-bottom:16px}
+.hero h1 span{color:var(--pink)}
+.hero-slogan{font-size:clamp(19px,2.2vw,27px);font-weight:700;color:#9a4a58;margin-bottom:18px}
+.hero-text{max-width:600px;color:#704952;font-size:16px;margin-bottom:28px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;justify-content:center;align-items:center;border:0;cursor:pointer;font:700 14px 'Be Vietnam Pro';padding:14px 22px;border-radius:999px;transition:.25s}
+.btn-primary{background:var(--pink);color:#fff;box-shadow:0 12px 25px rgba(250,121,141,.28)}
+.btn-primary:hover{transform:translateY(-2px);background:#ef657a}
+.btn-outline{background:#fff;color:var(--pink);border:1px solid var(--pink)}
+.hero-logo{width:min(520px,100%);margin:auto;border-radius:50%;box-shadow:var(--shadow);border:8px solid rgba(255,255,255,.8)}
+.section-head{text-align:center;max-width:680px;margin:0 auto 45px}
+.eyebrow{color:var(--pink);font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px}
+h2{font-size:clamp(34px,5vw,50px);margin-bottom:12px}
+.section-head p{color:#80535b}
+.services{background:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--cream);border:1px solid #f6d0d7;border-radius:25px;overflow:hidden;box-shadow:0 12px 35px rgba(120,50,65,.07);transition:.3s;position:relative}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.card.featured{border:2px solid var(--pink)}
+.ribbon{position:absolute;right:14px;top:14px;background:var(--pink);color:white;padding:6px 10px;border-radius:999px;font-size:11px;font-weight:800}
+.card-img{height:245px;overflow:hidden;background:var(--soft)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .card-img img{transform:scale(1.04)}
+.card-body{padding:24px}
+.card h3{font-size:23px;margin-bottom:9px}
+.card p{font-size:14px;color:#80535b;min-height:70px}
+.price{font-size:25px;font-weight:800;color:var(--pink);margin:16px 0}
+.price small{font-size:12px;color:#93636b;font-weight:500}
+.card .btn{width:100%}
+.about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-img{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:7px solid white}
+.about-img img{width:100%;height:520px;object-fit:cover}
+.about-copy p{margin:0 0 15px;color:#704952;font-size:15px}
+.highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}
+.highlight{background:white;border-radius:17px;padding:15px;text-align:center;border:1px solid #f4d2d9}
+.highlight strong{display:block;color:var(--pink);font-size:20px}.highlight span{font-size:11px;color:#7b555d}
+.order{background:linear-gradient(135deg,#fff 0%,#FCD9E0 100%)}
+.order-box{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:start}
+.order-info{background:var(--pink);color:#fff;border-radius:28px;padding:35px;box-shadow:var(--shadow)}
+.order-info h2{color:white;font-size:38px}.order-info p{opacity:.9;margin:12px 0 22px}
+.perks{display:grid;gap:12px}.perk{background:rgba(255,255,255,.16);padding:13px 15px;border-radius:15px;font-size:13px}
+.form{background:#fff;border-radius:28px;padding:32px;box-shadow:0 15px 45px rgba(120,50,65,.1)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}
+label{font-size:13px;font-weight:700;color:#6c3d47}
+input,select,textarea{width:100%;border:1px solid #eccbd2;background:#fffafa;border-radius:13px;padding:13px 14px;font:500 14px 'Be Vietnam Pro';color:#542c35;outline:none;transition:.2s}
+input:focus,select:focus,textarea:focus{border-color:var(--pink);box-shadow:0 0 0 4px rgba(250,121,141,.1)}
+textarea{min-height:110px;resize:vertical}
+.submit{width:100%;margin-top:18px;font-size:15px}
+.form-note{font-size:11px;color:#96727a;text-align:center;margin-top:10px}
+footer{background:#542c35;color:#fff;padding:45px 0 25px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h3{color:#fff;font-size:25px;margin-bottom:12px}footer p,footer a{font-size:13px;color:#f7dfe3}
+.footer-links{display:grid;gap:8px}.footer-links a:hover{color:var(--pink2)}
+.copyright{text-align:center;border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:20px;font-size:11px;color:#e8c8ce}
+.toast{position:fixed;right:20px;bottom:20px;background:#542c35;color:#fff;padding:15px 18px;border-radius:15px;box-shadow:0 15px 35px rgba(0,0,0,.2);transform:translateY(130px);opacity:0;transition:.35s;z-index:2000;font-size:13px}.toast.show{transform:translateY(0);opacity:1}
+@media(max-width:850px){
+.nav{height:68px}.navlinks{position:absolute;top:68px;left:0;right:0;background:#fff;display:none;flex-direction:column;padding:18px;gap:16px;border-bottom:1px solid #f4d2d9}.navlinks.open{display:flex}.menu-btn{display:block}.nav-cta{width:100%;text-align:center}
+.hero{min-height:auto;padding:120px 0 75px}.hero-grid,.about-grid,.order-box{grid-template-columns:1fr;gap:35px}.hero-logo{max-width:410px}.cards{grid-template-columns:1fr;max-width:520px;margin:auto}.card-img{height:300px}.about-img img{height:420px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+}
+@media(max-width:560px){
+.container{width:min(92%,420px)}section{padding:75px 0}.brand span{font-size:16px}.brand img{width:46px;height:46px}
+h1{font-size:46px}.hero-slogan{font-size:19px}.hero-text{font-size:14px}.buttons .btn{width:100%}.card-img{height:260px}
+.form{padding:22px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.about-img img{height:350px}.highlights{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="Tráng Xíu Hông?">
+      <img src="assets/image-1.webp" alt="Logo Tráng Xíu Hông?">
+      <span>Tráng Xíu Hông?</span>
+    </a>
+    <button class="menu-btn" aria-label="Mở menu" onclick="toggleMenu()">☰</button>
+    <nav class="navlinks" id="navlinks">
+      <a href="#home">Trang chủ</a>
+      <a href="#dich-vu">Dịch vụ</a>
+      <a href="#ve-chung-toi">Về chúng tôi</a>
+      <a class="nav-cta" href="#dat-hang">Đặt ngay</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="badge">🌶️ BÁNH TRÁNG ĂN VẶT • SHIP TẬN NƠI</div>
+      <h1>Tráng <span>Xíu</span> Hông?</h1>
+      <div class="hero-slogan">Trộn đi có chi mà ngại! 💗</div>
+      <p class="hero-text">Bánh tráng dẻo dai, đậm đà, đã miệng – trộn chuẩn gu, bùng vị đêm. Từ cơn thèm deadline đến những buổi tụ tập, cứ thèm là chốt!</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#dich-vu">🌶️ Xem menu</a>
+        <a class="btn btn-outline" href="#dat-hang">🛵 Đặt ngay</a>
+      </div>
+    </div>
+    <div><img class="hero-logo" src="assets/image-2.webp" alt="Tráng Xíu Hông?"></div>
+  </div>
+</section>
+
+<section class="services" id="dich-vu">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Menu nhà Tráng</div>
+      <h2>Thèm món nào, chốt món đó! 👀</h2>
+      <p>Ba lựa chọn đậm vị cho hội mê bánh tráng. Giá dễ thương, ăn một mình hay gom hội đều hợp.</p>
+    </div>
+    <div class="cards">
+      <article class="card featured">
+        <div class="ribbon">SIGNATURE ⭐</div>
+        <div class="card-img"><img src="assets/image-3.webp" alt="Bánh tráng sốt me"></div>
+        <div class="card-body">
+          <h3>Sa tế dầu hành tốp mỡ sốt me</h3>
+          <p>Sốt me chua cay bùng vị kết hợp dầu hành và tốp mỡ béo giòn – signature càng trộn càng cuốn.</p>
+          <div class="price">17.000đ <small>/ bịch</small></div>
+          <button class="btn btn-primary" onclick="chonMon('Bánh tráng sa tế dầu hành tốp mỡ sốt me - 17.000đ/bịch')">Chọn món 💗</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="assets/image-4.webp" alt="Bánh tráng sốt bò"></div>
+        <div class="card-body">
+          <h3>Sa tế dầu hành tốp mỡ sốt bò</h3>
+          <p>Sa tế cay thơm, dầu hành, tốp mỡ và sốt bò đậm đà hòa quyện – hợp team mê vị đậm, ăn là nhớ.</p>
+          <div class="price">17.000đ <small>/ bịch</small></div>
+          <button class="btn btn-primary" onclick="chonMon('Bánh tráng sa tế dầu hành tốp mỡ sốt bò - 17.000đ/bịch')">Chọn món 🌶️</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="assets/image-5.webp" alt="Bánh tráng dầu tỏi"></div>
+        <div class="card-body">
+          <h3>Sa tế muối nhuyễn dầu tỏi</h3>
+          <p>Sa tế cay thơm kết hợp muối nhuyễn và dầu tỏi, đậm vị, thơm béo và cực bắt miệng.</p>
+          <div class="price">15.000đ <small>/ bịch</small></div>
+          <button class="btn btn-primary" onclick="chonMon('Bánh tráng sa tế muối nhuyễn dầu tỏi - 15.000đ/bịch')">Chọn món 🧄</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="ve-chung-toi">
+  <div class="container about-grid">
+    <div class="about-img"><img src="assets/image-6.webp" alt="Bánh tráng Tráng Xíu Hông?"></div>
+    <div class="about-copy">
+      <div class="eyebrow">Về Tráng Xíu Hông?</div>
+      <h2>Trộn chuẩn gu,<br>bùng vị đêm! 🌙</h2>
+      <p>Khởi nguồn từ những cơn thèm ăn vặt đêm khuya của giới trẻ, Tráng Xíu Hông? ra đời với mong muốn mang đến trải nghiệm thưởng thức bánh tráng vừa trọn vị, vừa đậm chất riêng.</p>
+      <p>Linh hồn trong từng bịch bánh là phôi bánh tráng Tây Ninh phơi sương – dẻo dai tự nhiên, thơm mùi gạo mới và không bị bở. Kết hợp cùng sốt me chua cay, sốt bò đậm đà và tốp mỡ giòn rụm, từng miếng bánh tráng như bùng nổ hương vị.</p>
+      <p>Không chỉ là món ăn vặt, Tráng Xíu Hông? đồng hành cùng bạn trong giờ cày phim, chạy deadline hay tụ tập tâm sự. Sản phẩm được chuẩn bị chỉn chu, đẫm sốt và giao nhanh tận tay để dập tắt cơn thèm đêm!</p>
+      <div class="highlights">
+        <div class="highlight"><strong>Dẻo dai</strong><span>Phôi bánh tráng phơi sương</span></div>
+        <div class="highlight"><strong>Đậm đà</strong><span>Sốt & topping bùng vị</span></div>
+        <div class="highlight"><strong>Đã miệng</strong><span>Càng trộn càng cuốn</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="dat-hang">
+  <div class="container">
+    <div class="order-box">
+      <div class="order-info">
+        <div class="eyebrow" style="color:#fff2f5">Đặt bánh ngay</div>
+        <h2>Đêm nay thèm gì?</h2>
+        <p>Trộn Tráng Xíu Hông? thôi! Rủ hội bạn, gom đơn càng đông càng hời. 💗</p>
+        <div class="perks">
+          <div class="perk">🚚 <b>Freeship dưới 5km</b> – tiện lợi, nhanh gọn.</div>
+          <div class="perk">🌙 <b>Hỗ trợ ship đêm</b> – phục vụ cơn thèm bất chợt.</div>
+          <div class="perk">👯 <b>Deal nhóm đến 20–25%</b> – càng đông càng hời.</div>
+        </div>
+      </div>
+
+      <form class="form" id="orderForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Họ và tên *</label>
+            <input id="name" name="name" type="text" placeholder="Nhập tên của bạn" required>
+          </div>
+          <div class="field">
+            <label for="phone">Số điện thoại *</label>
+            <input id="phone" name="phone" type="tel" placeholder="Ví dụ: 09xx xxx xxx" required>
+          </div>
+          <div class="field full">
+            <label for="product">Nút mua / Chọn món *</label>
+            <select id="product" name="product" required>
+              <option value="">-- Chọn món bạn thèm --</option>
+              <option>Bánh tráng sa tế dầu hành tốp mỡ sốt me - 17.000đ/bịch</option>
+              <option>Bánh tráng sa tế dầu hành tốp mỡ sốt bò - 17.000đ/bịch</option>
+              <option>Bánh tráng sa tế muối nhuyễn dầu tỏi - 15.000đ/bịch</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="note">Ghi chú</label>
+            <textarea id="note" name="note" placeholder="Số lượng, mức cay, địa chỉ giao hàng hoặc yêu cầu khác..."></textarea>
+          </div>
+        </div>
+        <button class="btn btn-primary submit" type="submit">💗 Gửi đơn cho Tráng Xíu Hông?</button>
+        <div class="form-note">* Đây là form nhận thông tin đặt hàng mẫu. Bạn có thể kết nối với Zalo/Facebook hoặc hệ thống đơn hàng sau.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>Tráng Xíu Hông? 💗</h3>
+        <p>Trộn đi có chi mà ngại — bánh tráng đậm vị dành cho những cơn thèm bất chợt.</p>
+      </div>
+      <div>
+        <h3>Liên hệ</h3>
+        <div class="footer-links">
+          <a href="tel:09xxxxxxxx">📞 SĐT: 09xx xxx xxx</a>
+          <a href="#">💬 Zalo: Tráng Xíu Hông?</a>
+          <a href="#">📘 Facebook: Tráng Xíu Hông?</a>
+        </div>
+      </div>
+      <div>
+        <h3>Địa chỉ</h3>
+        <p>📍 Phường Thủ Dầu Một,<br>Thành phố Hồ Chí Minh</p>
+        <p style="margin-top:8px">🚚 Freeship trong phạm vi dưới 5km</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Tráng Xíu Hông? — Trộn đi có chi mà ngại. All rights reserved.</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+function toggleMenu(){
+  document.getElementById('navlinks').classList.toggle('open');
+}
+document.querySelectorAll('.navlinks a').forEach(a=>{
+  a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open'));
+});
+function chonMon(mon){
+  document.getElementById('product').value=mon;
+  document.getElementById('dat-hang').scrollIntoView({behavior:'smooth'});
+  showToast('Đã chọn món 💗 Điền thông tin để chốt đơn nhé!');
+}
+function showToast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  clearTimeout(window.toastTimer);
+  window.toastTimer=setTimeout(()=>t.classList.remove('show'),3000);
+}
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const name=document.getElementById('name').value.trim();
+  const phone=document.getElementById('phone').value.trim();
+  const product=document.getElementById('product').value;
+  if(!name||!phone||!product){
+    showToast('Bạn ơi, điền đủ thông tin để tụi mình chốt đơn nha! 🌷');
+    return;
+  }
+  showToast('Đã nhận thông tin! Tráng Xíu Hông? sẽ liên hệ bạn để xác nhận đơn 💗');
+  this.reset();
+});
+</script>
+</body>
+</html>
